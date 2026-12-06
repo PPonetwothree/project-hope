@@ -1,0 +1,12 @@
+{
+  "name": "PROJECT HOPE — Beyond the Diagnosis",
+  "short_name": "Project Hope",
+  "description": "A cozy, private pixel-art exploration game for people affected by cancer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f1e3",
+  "theme_color": "#8fbf7a",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
